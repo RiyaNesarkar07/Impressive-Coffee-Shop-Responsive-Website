@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cozy Coffee Shop</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Cozy Coffee</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#">Locations</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <!-- Hamburger Icon -->
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <section class="content">
+      <h1>Welcome to Cozy Coffee</h1>
+      <p>
+        Experience the best brews made with passion and love. Our coffee shop offers a warm, inviting atmosphere perfect for relaxing, meeting friends, or working on your next big idea.
+      </p>
+      <p>
+        Explore our menu featuring classic espresso drinks, specialty blends, and freshly baked pastries.
+      </p>
+      <a href="#" class="btn">See Our Menu</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Follow us on</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Facebook" class="social facebook">F</a>
+      <a href="#" aria-label="Instagram" class="social instagram">I</a>
+      <a href="#" aria-label="Twitter" class="social twitter">T</a>
+    </div>
+    <p>&copy; 2025 Cozy Coffee. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Toggle Menu on Mobile
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

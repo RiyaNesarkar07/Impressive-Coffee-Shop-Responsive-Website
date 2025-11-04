@@ -1,0 +1,247 @@
+ /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts */
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  background-color: #f3ede7;
+  color: #4b3b2b;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  position: sticky;
+  top: 0;
+  background: linear-gradient(
+      rgba(111, 78, 55, 0.85),
+      rgba(111, 78, 55, 0.85)
+    ),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1350&q=80')
+      no-repeat center center/cover;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4em;
+  font-weight: 700;
+  color: #f3ede7;
+  cursor: default;
+  letter-spacing: 1.5px;
+  user-select: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f3ede7;
+  font-weight: 600;
+  font-size: 1.1em;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #d9b382;
+  left: 0;
+  bottom: -5px;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #d9b382;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Hamburger Styling */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  width: 28px;
+  height: 22px;
+  justify-content: space-between;
+}
+
+.hamburger .bar {
+  height: 3px;
+  width: 100%;
+  background-color: #f3ede7;
+  border-radius: 10px;
+  transition: all 0.4s ease;
+}
+
+/* Hamburger animation when active */
+.hamburger.active .bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .bar:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Main Content */
+.content {
+  max-width: 700px;
+  margin: 80px auto 60px auto;
+  padding: 40px 30px;
+  background: #fffaf0;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(107, 77, 48, 0.3);
+  text-align: center;
+  user-select: none;
+}
+
+h1 {
+  color: #6f4e37;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 25px;
+  font-size: 2.8em;
+}
+
+p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #5a4225;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background-color: #d9b382;
+  color: #4b3b2b;
+  padding: 12px 28px;
+  font-weight: 700;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 5px 10px rgba(217, 179, 130, 0.5);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  background-color: #b98f55;
+  box-shadow: 0 7px 15px rgba(185, 143, 85, 0.7);
+}
+
+/* Responsive Nav - Tablets and smaller */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #6f4e37;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    border-radius: 0 0 15px 15px;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 999;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+    text-align: center;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+/* Very small mobile */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.6em;
+  }
+
+  .content {
+    margin: 40px 15px 40px 15px;
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 2.2em;
+  }
+
+  .btn {
+    padding: 10px 22px;
+    font-size: 1em;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #6f4e37;
+  color: #f3ede7;
+  text-align: center;
+  padding: 25px 15px;
+  user-select: none;
+}
+
+footer p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.social-icons {
+  margin-bottom: 12px;
+}
+
+.social {
+  display: inline-block;
+  background-color: #d9b382;
+  color: #6f4e37;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  margin: 0 8px;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 1.2em;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  user-select: none;
+}
+
+.social:hover {
+  background-color: #b98f55;
+  color: #fffaf0;
+}
